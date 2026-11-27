@@ -19,7 +19,7 @@ const detail: Record<string, { weDo: string[]; youGet: string[]; youDo: string }
     youDo: 'Share access, goals and any brand material you already have.',
   },
   '02': {
-    weDo: ['Low-fidelity wireframes for key pages', 'Visual direction & design system in Figma', 'Live review sessions — not email threads'],
+    weDo: ['Low-fidelity wireframes for key pages', 'Visual direction & design system in Figma', 'Live review sessions not email threads'],
     youGet: ['Clickable Figma prototype', 'Design system (type, colour, components)', 'Mobile & desktop layouts'],
     youDo: 'Join two short review calls and sign off the design.',
   },

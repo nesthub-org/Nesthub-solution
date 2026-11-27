@@ -665,15 +665,15 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'What services does NestHub Solution offer?',
-    a: 'AI integration, website development, mobile app development (Android & iOS), UI/UX design, SEO & digital marketing, and social media marketing — one senior team handling strategy through to launch, no handoffs.',
+    a: 'AI integration, website development, mobile app development (Android & iOS), UI/UX design, SEO & digital marketing, and social media marketing one senior team handling strategy through to launch, no handoffs.',
   },
   {
     q: 'Can you integrate AI into my website or app?',
-    a: 'Yes — chatbots, smart search, product recommendations, content generation, business automation and predictive analytics are all things we build into client products regularly.',
+    a: 'Yes, chatbots, smart search, product recommendations, content generation, business automation and predictive analytics are all things we build into client products regularly.',
   },
   {
     q: 'Do you build mobile apps as well as websites?',
-    a: 'Yes. We build native and cross-platform apps for Android and iOS, primarily with React Native, alongside the web work — useful when a product needs both from one team.',
+    a: 'Yes. We build native and cross-platform apps for Android and iOS, primarily with React Native, alongside the web work useful when a product needs both from one team.',
   },
   {
     q: 'Is NestHub Solution hiring?',
@@ -682,7 +682,7 @@ export const faqs: FaqItem[] = [
 ]
 
 export const aboutIntro =
-  "Founded in 2025, NestHub Solution is Jaipur's top-rated web development studio. Our team of designers, developers, and strategists serves businesses across Jaipur, Delhi, Mumbai, Bangalore, and all of India — delivering websites and digital products that drive real results."
+  "Founded in 2025, NestHub Solution is Jaipur's top-rated web development studio. Our team of designers, developers, and strategists serves businesses across Jaipur, Delhi, Mumbai, Bangalore, and all of India delivering websites and digital products that drive real results."
 
 export const values = [
   { title: 'Innovation First', body: 'We stay ahead of the curve, leveraging the latest technologies.', icon: 'target' },

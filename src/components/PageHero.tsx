@@ -72,7 +72,7 @@ export function HeroFacts({ facts }: { facts: { label: string; value: string }[]
 /** Blueprint closing call-to-action shared by the nav pages. */
 export function PageCta({
   title = "Let's build something great together.",
-  body = "Tell us what you're planning — we'll reply within one business day with next steps and a clear quote.",
+  body = "Tell us what you're planning we'll reply within one business day with next steps and a clear quote.",
 }: {
   title?: string
   body?: string

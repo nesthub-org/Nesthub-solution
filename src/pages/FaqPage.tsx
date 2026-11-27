@@ -22,7 +22,7 @@ const categorised: (FaqItem & { cat: Category })[] = [
   })),
   {
     q: 'What do you need from me to get started?',
-    a: 'Just a short call. Tell us your goals, audience and any deadlines — we turn that into a written brief and a fixed quote within a few days.',
+    a: 'Just a short call. Tell us your goals, audience and any deadlines we turn that into a written brief and a fixed quote within a few days.',
     cat: 'Working together',
   },
   {
@@ -102,7 +102,7 @@ export function FaqPage() {
             <span className="marker">answered.</span>
           </>
         }
-        description="Everything you need to know before booking a call. Search below or browse by topic — and if yours isn't here, just ask."
+        description="Everything you need to know before booking a call. Search below or browse by topic and if yours isn't here, just ask."
       >
         <PrimaryButton href="/contact">Ask us directly →</PrimaryButton>
         <GhostButton href={`https://wa.me/${brand.phone.replace(/[^0-9]/g, '')}`} external>
@@ -194,7 +194,7 @@ export function FaqPage() {
         </div>
       </section>
 
-      <PageCta title="Still have a question?" body={`Email ${brand.email} or message us on WhatsApp — a real person replies within one business day.`} />
+      <PageCta title="Still have a question?" body={`Email ${brand.email} or message us on WhatsApp a real person replies within one business day.`} />
     </main>
   )
 }

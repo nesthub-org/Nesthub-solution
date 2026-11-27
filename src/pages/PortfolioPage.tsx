@@ -68,7 +68,7 @@ export function PortfolioPage() {
             <span className="marker">and performs.</span>
           </>
         }
-        description="Every project here is live and in use — from artisanal e-commerce to trading education platforms and pharma brand systems. Open any one to see the full case study."
+        description="Every project here is live and in use from artisanal e-commerce to trading education platforms and pharma brand systems. Open any one to see the full case study."
         aside={
           <HeroFacts
             facts={[

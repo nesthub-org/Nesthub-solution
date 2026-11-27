@@ -11,7 +11,7 @@ export function Team() {
         <p className="sheet-label text-blueprint">Our team</p>
         <h2 className="mt-3 text-balance text-[38px] font-bold leading-[1.04] tracking-[-.035em] sm:text-[56px]">The people you&apos;ll work with</h2>
         <p className="mt-4 text-pretty text-[17px] leading-[1.5] text-ink/75 sm:text-[19px]">
-          A small, senior crew from Jaipur — the same people who scope your project are the ones who build it.
+          A small, senior crew from Jaipur the same people who scope your project are the ones who build it.
         </p>
       </div>
 

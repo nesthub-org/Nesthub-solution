@@ -13,7 +13,7 @@ import { aboutIntro, brand, team, values } from '../data/content'
 
 const story = [
   { year: '2025', title: 'NestHub is founded', body: 'Started in Jaipur with one idea: senior people doing the work themselves, no hand-offs.' },
-  { year: '2025', title: 'First client launches', body: 'Vedyara Agro Foods goes live with a full e-commerce store — online sales triple.' },
+  { year: '2025', title: 'First client launches', body: 'Vedyara Agro Foods goes live with a full e-commerce store online sales triple.' },
   { year: '2025', title: 'ScanIt is born', body: 'We build our own QR ordering product for restaurants, alongside client work.' },
   { year: '2026', title: 'Growing across India', body: 'Clients from Delhi to Bangalore, plus AI integrations, apps and growth marketing.' },
 ]

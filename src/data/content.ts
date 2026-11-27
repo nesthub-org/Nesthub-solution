@@ -28,6 +28,9 @@ import screenTheFineGrowSmall from '../assets/screen-thefinegrow-640.webp'
 import screenTheFineGrowPhone from '../assets/screen-thefinegrow-phone.webp'
 import screenIllusionmed from '../assets/screen-illusionmed.webp'
 import screenAgencyOS from '../assets/screen-agencyos.webp'
+import projectGsswa from '../assets/project-gsswa.webp'
+import screenGsswa from '../assets/screen-gsswa.webp'
+import screenGsswaSmall from '../assets/screen-gsswa-640.webp'
 
 export type IconDef = string[]
 
@@ -227,6 +230,8 @@ export interface Project {
   stack?: string
   outcome?: string
   year?: string
+  /** Portfolio card opens the live site (`href`) in a new tab instead of the case study. */
+  linkOut?: boolean
 }
 
 export type ProjectKind = 'websites' | 'platforms' | 'ai'
@@ -306,6 +311,28 @@ export const projects: Project[] = [
     stack: 'React, Framer Motion',
     outcome: 'Online appointments',
     year: '2026',
+  },
+  {
+    slug: 'gsswa',
+    title: 'GSSWA',
+    body: 'A nationwide platform for the Gramin Swasthya Sevak Welfare Association, uniting rural health workers with membership sign-up, training and welfare programs, legal support and a gallery of events across India.',
+    category: 'NGO & Membership Platform',
+    tags: ['NGO', 'Membership Portal', 'Healthcare', 'Responsive'],
+    highlights: [
+      'Online membership sign-up and member login for Swasthya Sevaks across India',
+      'Training, welfare and legal-support programs presented in a clear, mission-led layout',
+      'Mobile-first design with an app-style bottom navigation for members in the field',
+    ],
+    href: 'https://gsswa.in/',
+    image: projectGsswa,
+    logo: logoGSS,
+    accent: 'orange',
+    screen: screenGsswa,
+    screenSmall: screenGsswaSmall,
+    kinds: ['websites', 'platforms'],
+    outcome: 'Serving rural India since 2017',
+    year: '2026',
+    linkOut: true,
   },
   {
     slug: 'thefinegrow',

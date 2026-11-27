@@ -120,7 +120,11 @@ export function PortfolioPage() {
                   transition={{ duration: 0.4, delay: Math.min(i * 0.05, 0.25), ease: [0.16, 1, 0.3, 1] }}
                   className="group overflow-hidden rounded-[24px] border border-line bg-white"
                 >
-                  <a href={`/case-studies#${p.slug}`} className="block text-ink">
+                  <a
+                    href={p.linkOut ? p.href : `/case-studies#${p.slug}`}
+                    {...(p.linkOut ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                    className="block text-ink"
+                  >
                     <div className="relative aspect-[16/10] overflow-hidden" style={{ background: `linear-gradient(160deg, ${c[50]}, ${c[100]})` }}>
                       <img
                         src={p.screen}

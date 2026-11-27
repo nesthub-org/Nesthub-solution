@@ -80,7 +80,7 @@ export function ServicesPage() {
             <span className="marker">One senior team.</span>
           </>
         }
-        description="Strategy, design, engineering and growth under one roof — so nothing gets lost in a hand-off between agencies. Pick one service or combine them into a full launch."
+        description="Strategy, design, engineering and growth under one roof so nothing gets lost in a hand-off between agencies. Pick one service or combine them into a full launch."
         aside={
           <HeroFacts
             facts={[

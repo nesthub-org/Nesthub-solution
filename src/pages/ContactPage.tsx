@@ -17,7 +17,7 @@ const channels = [
 ]
 
 const next = [
-  { n: '1', title: 'We reply within 24 hours', body: 'A real person reads your message and replies — usually the same day.' },
+  { n: '1', title: 'We reply within 24 hours', body: 'A real person reads your message and replies usually the same day.' },
   { n: '2', title: 'Free discovery call', body: '30 minutes to understand your goals, audience and timeline.' },
   { n: '3', title: 'Written proposal', body: 'A clear scope, fixed quote and timeline you can share with your team.' },
 ]
